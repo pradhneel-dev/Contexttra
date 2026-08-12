@@ -1,0 +1,1 @@
+export default function Navbar({ onHome }) { return <nav className="border-b border-slate-200 bg-white"><div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4"><button onClick={onHome} className="text-xl font-bold tracking-tight text-indigo-700">CONTEXTTRA</button><span className="text-sm text-slate-500">Document intelligence</span></div></nav> }

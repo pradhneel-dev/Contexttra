@@ -1,0 +1,1 @@
+export default function SourceCard({ source }) { return <article className="rounded-lg border border-slate-200 bg-slate-50 p-4"><p className="text-xs font-semibold uppercase tracking-wide text-indigo-700">Source — Page {source.page_number} · Chunk {source.chunk_index + 1}</p><p className="mt-2 text-sm leading-6 text-slate-700">{source.text}</p></article> }
