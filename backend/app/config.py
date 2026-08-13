@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     qdrant_api_key: str | None = None
     qdrant_collection_name: str = "contextra_documents"
     frontend_url: str = "http://localhost:5173"
-    max_upload_mb: int = 15
+    max_upload_mb: int = 5
     chunk_size_words: int = 650
     chunk_overlap_words: int = 100
     top_k: int = 5

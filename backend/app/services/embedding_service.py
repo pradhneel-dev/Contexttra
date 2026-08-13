@@ -13,10 +13,20 @@ def _model():
 def embed_texts(texts: list[str]) -> list[list[float]]:
     if not texts:
         return []
+
     try:
-        vectors = _model().encode(texts, normalize_embeddings=True, show_progress_bar=False)
+        vectors = _model().encode(
+            texts,
+            batch_size=8,
+            normalize_embeddings=True,
+            show_progress_bar=False,
+        )
     except Exception as exc:
-        raise HTTPException(503, "The embedding model is unavailable. Please try again shortly.") from exc
+        raise HTTPException(
+            503,
+            "The embedding model is unavailable. Please try again shortly.",
+        ) from exc
+
     return vectors.tolist()
 
 
